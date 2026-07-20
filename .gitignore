@@ -1,0 +1,24 @@
+node_modules/
+dist-electron/
+dist-renderer/
+release/
+.DS_Store
+*.log
+AGENTS.md
+
+# Configurazioni e credenziali locali
+.env
+.env.*
+!.env.example
+.npmrc
+
+# Certificati e chiavi di firma
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+
+# Eventuali dati locali dell'app
+/state.json
+/user-data/
